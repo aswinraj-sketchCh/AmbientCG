@@ -1,0 +1,7 @@
+# Python tools for the story-short pipeline
+faster-whisper      # speech to text with word timings (captions)
+praat-parselmouth   # voice pitch / formant measurement
+yt-dlp              # download reference videos where the site allows it
+numpy
+pillow
+pocketsphinx        # forced alignment used by the Nixly kit's tools/voice.py
